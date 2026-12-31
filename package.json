@@ -1,0 +1,16 @@
+{
+  "name": "ai-launcher",
+  "productName": "AI启动器",
+  "version": "1.0.4",
+  "description": "AI 启动器 · Minecraft 客户端",
+  "main": "main.js",
+  "author": "local",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^33.4.11"
+  }
+}
